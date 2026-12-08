@@ -69,7 +69,7 @@
 
   .group{font-size:15px;font-weight:600;color:var(--muted);margin:0 0 14px}
   .projects + .group{margin-top:40px}
-  .projects.one{grid-template-columns:1fr}
+  .projects.one{grid-template-columns:1fr;gap:20px}
   .projects.one .card{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:40px}
   .projects.one .card > .tag,.projects.one .card > h3,.projects.one .card > p{grid-column:1}
   .projects.one .card > ul{grid-column:2;grid-row:1 / span 3;align-self:center;margin:0}
@@ -83,7 +83,7 @@
   @media (max-width:960px){.projects.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 
-  .events{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .events{display:grid;grid-template-columns:1fr;gap:32px}
   .ecol{display:flex;flex-direction:column;gap:14px;min-width:0}
   .ecol .group{margin-bottom:0}
   .ecard{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px;text-decoration:none;color:#33404d;font-size:15.5px;transition:border-color .15s}
@@ -219,7 +219,7 @@
     </div>
 
     <h3 class="group">Healthcare machine learning</h3>
-    <div class="projects three">
+    <div class="projects one">
 
       <article class="card">
         <div class="tag">Predictive modelling · Early warning</div>
@@ -233,7 +233,7 @@
         <div class="chips"><span class="chip">PyTorch</span><span class="chip">Time series</span><span class="chip">Mamba / SSMs</span><span class="chip">Explainability</span></div>
         <div class="links">
           <a href="https://github.com/MariaGalanty/ecg-icu-af-prediction-mamba" target="_blank" rel="noopener">Code →</a>
-          <a href="https://scholar.google.com/scholar?q=%22Prediction+of+atrial+fibrillation+onset+from+continuous+intensive+care+unit+ECG+monitoring%22" target="_blank" rel="noopener">Paper →</a>
+          <a href="https://papers.miccai.org/miccai-2026-sat/paper/AMAI_060.pdf" target="_blank" rel="noopener">Paper →</a>
         </div>
       </article>
 
@@ -339,8 +339,8 @@
     <h2>Publications</h2>
     <p class="sub">First-authored, peer-reviewed publications.</p>
     <ol class="pubs">
-      <li><a href="https://scholar.google.com/scholar?q=%22Prediction+of+atrial+fibrillation+onset+from+continuous+intensive+care+unit+ECG+monitoring%22" target="_blank" rel="noopener">Prediction of atrial fibrillation onset from continuous intensive care unit ECG monitoring: a deep learning approach</a><span class="venue">Galanty M. et al. · AMAI Workshop, MICCAI · 2026</span></li>
-      <li><a href="https://scholar.google.com/scholar?q=%22Leveraging+ECG+foundation+models+in+critical+care+for+sinus+rhythm+and+atrial+fibrillation+classification%22" target="_blank" rel="noopener">Leveraging ECG foundation models in critical care for sinus rhythm and atrial fibrillation classification</a><span class="venue">Galanty M. et al. · Intensive Care Medicine Experimental · 2026</span></li>
+      <li><a href="https://papers.miccai.org/miccai-2026-sat/paper/AMAI_060.pdf" target="_blank" rel="noopener">Prediction of atrial fibrillation onset from continuous intensive care unit ECG monitoring: a deep learning approach</a><span class="venue">Galanty M. et al. · AMAI Workshop, MICCAI · 2026</span></li>
+      <li><a href="https://link.springer.com/article/10.1186/s40635-026-00949-7" target="_blank" rel="noopener">Leveraging ECG foundation models in critical care for sinus rhythm and atrial fibrillation classification</a><span class="venue">Galanty M. et al. · Intensive Care Medicine Experimental · 2026</span></li>
       <li><a href="https://doi.org/10.59275/j.melba.2025-9fe7" target="_blank" rel="noopener">Investigating sex bias in ECG classification for atrial fibrillation, sinus rhythm and myocardial infarction</a><span class="venue">Galanty M. et al. · Machine Learning for Biomedical Imaging (MELBA) · 2025</span></li>
       <li><a href="https://www.nature.com/articles/s41598-024-83218-5" target="_blank" rel="noopener">Assessing the documentation of publicly available medical image and signal datasets and their impact on bias using the BEAMRAD tool</a><span class="venue">Galanty M. et al. · Scientific Reports · 2024</span></li>
     </ol>
